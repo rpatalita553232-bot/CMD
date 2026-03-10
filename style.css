@@ -1,0 +1,205 @@
+/* Reset */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Segoe UI', sans-serif;
+}
+
+/* Background */
+
+body{
+background:linear-gradient(135deg,#141e30,#243b55);
+min-height:100vh;
+padding:40px;
+display:flex;
+justify-content:center;
+align-items:flex-start;
+color:#e6e6e6;
+}
+
+/* Cards */
+
+.card{
+background:#1f2a40;
+width:420px;
+padding:40px;
+border-radius:12px;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+.card h2{
+text-align:center;
+margin-bottom:20px;
+color:#f1f1f1;
+}
+
+/* Dashboard */
+
+.dashboard{
+background:#1f2a40;
+width:1100px;
+padding:35px;
+border-radius:12px;
+box-shadow:0 10px 40px rgba(0,0,0,0.4);
+}
+
+/* Inputs */
+
+input, textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border-radius:6px;
+border:none;
+background:#2f3b55;
+color:#fff;
+}
+
+input::placeholder{
+color:#bbb;
+}
+
+/* Buttons */
+
+button{
+background:#00c6ff;
+border:none;
+padding:12px;
+color:#000;
+border-radius:6px;
+cursor:pointer;
+font-weight:bold;
+width:100%;
+transition:0.2s;
+}
+
+button:hover{
+background:#00a6d6;
+}
+
+/* Top Buttons */
+
+.top-actions{
+margin:20px 0;
+}
+
+.btn{
+padding:10px 18px;
+border-radius:6px;
+text-decoration:none;
+font-weight:bold;
+margin-right:10px;
+}
+
+/* Add */
+
+.btn-add{
+background:#00e676;
+color:#000;
+}
+
+.btn-add:hover{
+background:#00c853;
+}
+
+/* Logout */
+
+.btn-logout{
+background:#ff5252;
+color:#fff;
+}
+
+.btn-logout:hover{
+background:#ff1744;
+}
+
+/* Table */
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+th{
+background:#2f3b55;
+padding:12px;
+text-align:left;
+color:#00c6ff;
+}
+
+td{
+padding:12px;
+border-bottom:1px solid #394867;
+}
+
+tr:hover{
+background:#2b3650;
+}
+
+/* Action links */
+
+.action-edit{
+color:#00c6ff;
+font-weight:bold;
+}
+
+.action-delete{
+color:#ff5252;
+font-weight:bold;
+}
+
+/* Header layout */
+
+.header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:25px;
+}
+
+/* Buttons container */
+
+.top-actions{
+display:flex;
+gap:12px;
+}
+
+/* Buttons */
+
+.btn{
+padding:10px 16px;
+border-radius:6px;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* Add */
+
+.btn-add{
+background:#00e676;
+color:black;
+}
+
+/* Logout */
+
+.btn-logout{
+background:#ff5252;
+color:white;
+}
+/* Auth links (Login here / Create account) */
+
+.auth-link{
+color:#00c6ff;
+font-weight:600;
+text-decoration:none;
+display:inline-block;
+margin-top:10px;
+}
+
+.auth-link:hover{
+color:#00e5ff;
+text-decoration:underline;
+}
